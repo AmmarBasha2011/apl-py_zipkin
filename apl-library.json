@@ -1,0 +1,20 @@
+{
+  "name": "py_zipkin",
+  "package": "py-zipkin",
+  "version": "1.0.0",
+  "title": "مكتبة py_zipkin — مكتبة py_zipkin للغة APL للغة APL",
+  "description": "مكتبة py_zipkin للغة APL. كلمات عربية للغة APL تلف حزمة py_zipkin.",
+  "entry": "py_zipkin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py-zipkin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py_zipkin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py_zipkin"
+}
